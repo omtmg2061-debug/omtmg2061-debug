@@ -109,6 +109,7 @@ Gemini AI, Supabase and Oracle.
 ## 🌐 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-My_Profile-181717?style=for-the-badge&logo=github)](https://github.com/omtmg2061-debug)
+https://ai-guru-class.vercel.app
 
 ---
 
